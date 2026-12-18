@@ -1,0 +1,16 @@
+env.sh
+work/
+datasets/
+third_party/backbone/
+__pycache__/
+*.pyc
+*.safetensors
+*.ply
+*.pt
+*.mkv
+*.log
+.DS_Store
+.vscode/
+.idea/
+checkpoints/
+out/

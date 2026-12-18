@@ -1,0 +1,2 @@
+# Training scenes: 112 DL3DV-10K scenes (64-hex hashes, one per line), disjoint from configs/scenes_dl3dv_benchmark.txt.
+# Mip-NeRF 360 and NeRFBusters are not used for training.

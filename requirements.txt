@@ -1,0 +1,6 @@
+# On top of the backbone repository's requirements (third_party/backbone/requirements.txt, torch 2.x + CUDA 12) and its CUDA extensions.
+# Tested versions (Python 3.11, torch 2.5.1, CUDA 12.2):
+peft==0.21.2
+safetensors>=0.4
+av==12.3.0
+huggingface-hub==0.36.0
